@@ -1,0 +1,21 @@
+{
+  "name": "Md. Mostafa Kamal — Portfolio",
+  "short_name": "Mostafa Kamal",
+  "description": "Portfolio of Md. Mostafa Kamal — JUST CSE, Software Engineer & Competitive Programmer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0b",
+  "theme_color": "#0a0a0b",
+  "icons": [
+    {
+      "src": "./favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "./favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

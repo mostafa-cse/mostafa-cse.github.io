@@ -25,6 +25,9 @@
 <meta property="profile:username" content="mostafa-cse">
 <meta property="og:url" content="https://mostafa-cse.github.io/">
 <meta property="og:image" content="https://mostafa-cse.github.io/profile.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="536">
+<meta property="og:image:height" content="556">
 <meta property="og:image:alt" content="Md. Mostafa Kamal — JUST CSE, Software Engineer and Competitive Programmer">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Md. Mostafa Kamal — JUST CSE | Software Engineer &amp; Competitive Programmer">
@@ -53,6 +56,15 @@
       "description": "Official portfolio of Md. Mostafa Kamal (Md Mostafa Kamal) — B.Sc. in CSE at JUST, Software Engineer, Competitive Programmer (Codeforces Expert), and Problem Setter at JUST ACM Lab."
     },
     {
+      "@type": "ImageObject",
+      "@id": "https://mostafa-cse.github.io/#profileimage",
+      "url": "https://mostafa-cse.github.io/profile.jpg",
+      "contentUrl": "https://mostafa-cse.github.io/profile.jpg",
+      "width": 536,
+      "height": 556,
+      "caption": "Md. Mostafa Kamal — JUST CSE, Software Engineer and Competitive Programmer"
+    },
+    {
       "@type": "Person",
       "@id": "https://mostafa-cse.github.io/#person",
       "name": "Md. Mostafa Kamal",
@@ -74,7 +86,9 @@
       "mainEntityOfPage": {
         "@id": "https://mostafa-cse.github.io/#profilepage"
       },
-      "image": "https://mostafa-cse.github.io/profile.jpg",
+      "image": {
+        "@id": "https://mostafa-cse.github.io/#profileimage"
+      },
       "email": "mailto:mostafakamal.cse2022@gmail.com",
       "jobTitle": "Software Engineer & Competitive Programmer",
       "description": "Md. Mostafa Kamal is a Computer Science and Engineering (CSE) student at Jashore University of Science and Technology (JUST), Codeforces Expert (1718 max rating), and problem setter at JUST ACM Lab.",
@@ -134,7 +148,10 @@
       "url": "https://mostafa-cse.github.io/",
       "name": "Md. Mostafa Kamal — JUST CSE Official Portfolio",
       "dateCreated": "2026-01-01T00:00:00+06:00",
-      "dateModified": "2026-11-28T17:35:00+06:00",
+      "dateModified": "2026-11-29T11:35:00+06:00",
+      "primaryImageOfPage": {
+        "@id": "https://mostafa-cse.github.io/#profileimage"
+      },
       "mainEntity": {
         "@id": "https://mostafa-cse.github.io/#person"
       }
@@ -143,8 +160,11 @@
 }
 </script>
 
-<!-- Gold monogram favicon -->
+<!-- Gold monogram favicons (raster 96x96 PNG for Google Search + crisp SVG + Apple touch) -->
+<link rel="icon" type="image/png" sizes="96x96" href="./favicon-96x96.png">
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<link rel="manifest" href="./site.webmanifest">
 
 <link rel="stylesheet" href="./tokens.css">
 <link rel="stylesheet" href="./base.css">
